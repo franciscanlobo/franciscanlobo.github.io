@@ -3,375 +3,545 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio</title>
-    <link rel="icon" type="image/png" href="assets/images/logo.png" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <meta
+      name="description"
+      content="Portfolio of Francis Gabrielle Canlobo, an IT student exploring software and web development."
+    />
+    <meta name="theme-color" content="#10100f" />
+
+    <title>Francis Gabrielle Canlobo — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
     />
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css?family=Poppins"
-      rel="stylesheet"
-    />
 
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
 
   <body>
-    <nav class="navbar navbar-expand-lg shadow px-4 sticky-top custom-navbar">
-      <div class="container-fluid">
-        <a class="navbar-brand d-flex align-items-center" href="#Home">
-          <img
-            src="assets/images/logo.png"
-            alt="Logo"
-            width="50"
-            class="d-inline-block align-text-top me-2"
-          />
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- NAVIGATION -->
+    <nav
+      class="navbar navbar-expand-lg site-nav sticky-top"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="#home" aria-label="Kiko home">
+          FGC<span>.</span>
         </a>
 
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
+          data-bs-target="#siteNav"
+          aria-controls="siteNav"
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div
-          class="collapse navbar-collapse justify-content-end"
-          id="navbarNav"
-        >
-          <ul class="navbar-nav">
-            <li class="nav-item px-3">
-              <a class="nav-link" href="#Home">Home</a>
+        <div class="collapse navbar-collapse" id="siteNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
             </li>
-            <li class="nav-item px-3">
-              <a class="nav-link" href="#About">About</a>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#toolkit">Toolkit</a>
             </li>
-            <li class="nav-item px-3">
-              <a class="nav-link" href="#Projects">Projects</a>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#work">Projects</a>
             </li>
-            <li class="nav-item px-3">
-              <a class="nav-link" href="#Contacts">Contact</a>
+
+            <li class="nav-item">
+              <a class="nav-link nav-contact" href="#contact">
+                Get in touch <span aria-hidden="true">↗</span>
+              </a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
 
-    <section class="hero-section py-5" id="Home">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-12 col-md-7 text-center text-md-start">
-            <h1 class="fw-bold mb-2 display-4">Francis Gabrielle Canlobo</h1>
-            <h5 class="fw-light mb-4">
-              Junior IT Student | Aspiring Web Developer
-            </h5>
+    <main id="main">
+      <!-- HERO SECTION -->
+      <header class="hero section-shell" id="home">
+        <div class="hero-grid"></div>
 
-            <div class="mb-4">
-              <a
-                href="https://www.facebook.com/francisgabrielle.canlobo"
-                class="socials text-white fs-3 me-3"
-                target="_blank"
-              >
-                <i class="bi bi-facebook"></i>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot"></span>
+              IT STUDENT · OPEN TO LEARNING
+            </p>
+
+            <h1>
+              Hey, I’m Kiko.<br />
+              <span>I make things. Mostly digital.</span>
+            </h1>
+
+            <p class="hero-intro">
+              IT student, curious builder, and a little bit of a film person. I
+              like exploring how things work, making things look good, and
+              turning ideas into something people can actually use.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="about.html">
+                A little more about me
+                <span aria-hidden="true">↗</span>
               </a>
-              <a
-                href="https://www.instagram.com/kiksbatowsk1/"
-                class="socials text-white fs-3 me-3"
-                target="_blank"
-              >
-                <i class="bi bi-instagram"></i>
-              </a>
-              <a
-                href="https://github.com/franciscanlobo"
-                class="socials text-white fs-3 me-3"
-                target="_blank"
-              >
-                <i class="bi bi-github"></i>
+
+              <a class="text-link" href="#work">
+                Explore my work
+                <span aria-hidden="true">↘</span>
               </a>
             </div>
 
-            <p class="lead mb-0">
-              I craft clean, responsive web experiences and interactive
-              interfaces using modern web technologies.
+            <div class="hero-meta">
+              <span>
+                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                Batangas, Philippines
+              </span>
+
+              <span>
+                <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                Polytechnic University of the Philippines – Sto. Tomas
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img
+                src="assets/images/profile-2.webp"
+                alt="Portrait of Francis Gabrielle Canlobo"
+              />
+
+              <span class="portrait-index">FGC / 01</span>
+            </div>
+
+            <div class="orbit-note">
+              <span>Currently</span>
+              <strong>Learning<br />by building.</strong>
+            </div>
+
+            <span class="visual-cross cross-one" aria-hidden="true">+</span>
+            <span class="visual-cross cross-two" aria-hidden="true">+</span>
+          </div>
+        </div>
+
+        <div class="hero-bottom container">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-line"></span>
+          <span>01 — 04</span>
+        </div>
+      </header>
+
+      <!-- ABOUT PREVIEW -->
+      <section class="section-block" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">01 / THE SHORT VERSION</p>
+
+            <h2>
+              IT student.<br />
+              <span>Curious human.</span>
+            </h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-statement">
+              <p class="large-copy">
+                A mix of code, creativity, and curiosity. I enjoy learning by
+                making things—and occasionally disappearing into a good movie.
+              </p>
+            </div>
+
+            <div class="about-detail">
+              <p>
+                My experience so far includes web development, programming,
+                database-related coursework, and collaborative system
+                development. I’m still figuring out which corner of tech feels
+                most like home, so I’m keeping my options open.
+              </p>
+
+              <p>
+                Outside the technical side, I’m into films, visual design, and
+                the little details that give a project its personality.
+              </p>
+
+              <a class="text-link" href="about.html">
+                Get to know me a little more
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLKIT -->
+      <section class="section-block toolkit-section" id="toolkit">
+        <div class="container">
+          <div class="section-heading compact-heading">
+            <p class="eyebrow">02 / MY TOOLKIT</p>
+
+            <h2>Tools I've <span>worked with.</span></h2>
+
+            <p class="section-subtitle">
+              A snapshot of technologies I've used in coursework and projects.
+              This list will grow as I keep learning.
             </p>
           </div>
 
-          <div class="col-12 col-md-5 text-center mt-4 mt-md-0">
-            <img
-              src="assets/images/profile.png"
-              alt="Profile"
-              class="img-fluid rounded-circle shadow"
-              style="max-width: 300px"
-            />
+          <div class="toolkit-grid">
+            <div class="tool-group">
+              <span class="tool-number">01</span>
+
+              <h3>Web</h3>
+
+              <div class="tag-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <span class="tool-number">02</span>
+
+              <h3>Programming</h3>
+
+              <div class="tag-list">
+                <span>Python</span>
+                <span>Java</span>
+                <span>PHP</span>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <span class="tool-number">03</span>
+
+              <h3>Data &amp; Tools</h3>
+
+              <div class="tag-list">
+                <span>MySQL</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
           </div>
+
+          <p class="toolkit-note">
+            <i class="bi bi-info-circle" aria-hidden="true"></i>
+            Skills are presented as technologies I've had exposure to—not as
+            claims of expert-level proficiency.
+          </p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="About-section mt-5" id="About">
-      <div class="container px-4">
-        <h2 class="text-center mb-4">About Me</h2>
+      <!-- PROJECTS -->
+      <section class="section-block work-section" id="work">
+        <div class="container">
+          <div class="section-heading work-heading">
+            <div>
+              <p class="eyebrow">03 / SELECTED WORK</p>
 
-        <div class="row align-items-center justify-content-center g-4">
-          <div class="col-12 col-md-4 text-center">
-            <img
-              src="assets/images/profile-2.png"
-              alt="Profile"
-              class="img-fluid rounded-circle shadow"
-              style="max-width: 220px"
-            />
+              <h2>Projects &amp; <span>experiments.</span></h2>
+            </div>
+
+            <p class="section-subtitle">
+              A selection of academic work and projects that reflect what I've
+              been learning.
+            </p>
           </div>
 
-          <div class="col-12 col-md-8">
-            <div
-              class="card p-4 rounded-4 bg-white shadow-sm text-center text-md-start"
-            >
-              <p>
-                Hello! I'm <strong>Francis Gabrielle Canlobo</strong>, a Junior
-                IT student from the Polytechnic University of the Philippines –
-                Sto. Tomas.
-              </p>
+          <!-- FEATURED PROJECT: RAINGUARD -->
+          <article class="featured-project">
+            <div class="featured-visual">
+              <img
+                src="assets/images/bgp.webp"
+                alt="Programming code visual representing the RainGuard project"
+              />
+
+              <span class="featured-label">CAPSTONE PROJECT</span>
+
+              <span class="featured-mark">RG<span>.</span></span>
+            </div>
+
+            <div class="featured-content">
+              <p class="project-kicker">01 / SYSTEM DEVELOPMENT</p>
+
+              <h3>RainGuard</h3>
 
               <p>
-                I focus on building clean, responsive, and user-friendly web
-                interfaces.
+                A mobile application for rainfall forecasting and flood risk
+                assessment to support barangay disaster preparedness. The
+                project combines a rainfall forecasting component with community
+                reporting, official alerts, and preparedness information.
               </p>
 
-              <div
-                class="d-flex flex-wrap gap-2 mt-3 justify-content-center justify-content-md-start"
+              <div class="project-tags">
+                <span>Android</span>
+                <span>Web Dashboard</span>
+                <span>XGBoost</span>
+                <span>System Development</span>
+              </div>
+
+              <p class="project-footnote">
+                Developed as an academic capstone project with a team.
+              </p>
+            </div>
+          </article>
+
+          <!-- OTHER PROJECTS -->
+          <div class="project-grid">
+            <!-- PROJECT 1 -->
+            <article class="project-card">
+              <a
+                class="project-image"
+                href="https://franciscanlobo.github.io/project-1/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Samsung Galaxy showcase project"
               >
-                <span class="badge bg-dark text-white">HTML</span>
-                <span class="badge bg-dark text-white">CSS</span>
-                <span class="badge bg-dark text-white">Bootstrap</span>
-                <span class="badge bg-dark text-white">JavaScript</span>
-                <span class="badge bg-dark text-white">APIs</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+                <img
+                  src="assets/images/act-4.webp"
+                  alt="Samsung Galaxy Z Flip product image"
+                />
 
-    <section class="tech-section mt-5">
-      <div class="container text-center">
-        <h2 class="mb-4">Tech Stack</h2>
+                <span class="image-link" aria-hidden="true">↗</span>
+              </a>
 
-        <div class="row justify-content-center g-3">
-          <div class="col-6 col-md-3">
-            <div class="tech-card p-3 rounded-3">
-              <i class="bi bi-filetype-html fs-2"></i>
-              <p class="mb-0 mt-2">HTML</p>
-            </div>
-          </div>
+              <div class="project-card-body">
+                <p class="project-kicker">02 / WEB DEVELOPMENT</p>
 
-          <div class="col-6 col-md-3">
-            <div class="tech-card p-3 rounded-3">
-              <i class="bi bi-filetype-css fs-2"></i>
-              <p class="mb-0 mt-2">CSS</p>
-            </div>
-          </div>
+                <h3>Samsung Galaxy Showcase</h3>
 
-          <div class="col-6 col-md-3">
-            <div class="tech-card p-3 rounded-3">
-              <i class="bi bi-bootstrap fs-2"></i>
-              <p class="mb-0 mt-2">Bootstrap</p>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-3">
-            <div class="tech-card p-3 rounded-3">
-              <i class="bi bi-github fs-2"></i>
-              <p class="mb-0 mt-2">GitHub</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="Projects-section mt-5" id="Projects">
-      <div class="container">
-        <h2 class="text-center">Web Development Projects</h2>
-        <div class="row justify-content-center">
-          <div class="container my-3">
-            <div class="row justify-content-center g-4">
-              <div class="col-12 col-md-6 col-lg-3">
-                <div
-                  class="proj-card bg-dark rounded-4 shadow-sm overflow-hidden"
-                >
-                  <img
-                    src="assets/images/act-4.png"
-                    alt="Project 1"
-                    class="img-fluid img-card"
-                  />
-                  <div
-                    class="project-overlay d-flex justify-content-center align-items-center"
-                  >
-                    <a
-                      href="https://franciscanlobo.github.io/project-1/"
-                      class="overlay-link"
-                      target="_blank"
-                    >
-                      Activity 4
-                    </a>
-                  </div>
-                </div>
-                <p class="p-3 text-white mb-0">
-                  A modern website showcasing the innovative design and features
-                  of the Samsung Galaxy Flip Z 7.
+                <p>
+                  A product-focused website presenting the design and features
+                  of the Samsung Galaxy Z Flip.
                 </p>
-              </div>
 
-              <div class="col-12 col-md-6 col-lg-3">
-                <div
-                  class="proj-card bg-dark rounded-4 shadow-sm overflow-hidden"
-                >
-                  <img
-                    src="assets/images/act-5.png"
-                    alt="Project 2"
-                    class="img-fluid img-card"
-                  />
-                  <div
-                    class="project-overlay d-flex justify-content-center align-items-center"
-                  >
-                    <a
-                      href="https://franciscanlobo.github.io/project-2/"
-                      class="overlay-link"
-                      target="_blank"
-                    >
-                      Activity 5
-                    </a>
-                  </div>
-                </div>
-                <p class="p-3 text-white mb-0">
-                  A responsive website showcasing the beauty, culture, and
-                  attractions of Kyoto, Japan.
-                </p>
-              </div>
-
-              <div class="col-12 col-md-6 col-lg-3">
-                <div
-                  class="proj-card bg-dark rounded-4 shadow-sm overflow-hidden"
-                >
-                  <img
-                    src="assets/images/act-6.png"
-                    alt="Project 2"
-                    class="img-fluid img-card"
-                  />
-                  <div
-                    class="project-overlay d-flex justify-content-center align-items-center"
-                  >
-                    <a
-                      href="https://franciscanlobo.github.io/project-3/"
-                      class="overlay-link"
-                      target="_blank"
-                    >
-                      Activity 6
-                    </a>
-                  </div>
-                </div>
-                <p class="p-3 text-white mb-0">
-                  A creative website showing the magical wonders of Studio
-                  Ghibli.
-                </p>
-              </div>
-
-              <div class="col-12 col-md-6 col-lg-3">
-                <div
-                  class="proj-card bg-dark rounded-4 shadow-sm overflow-hidden"
-                >
-                  <img
-                    src="assets/images/act-7.png"
-                    alt="Project 2"
-                    class="img-fluid img-card"
-                  />
-                  <div
-                    class="project-overlay d-flex justify-content-center align-items-center"
-                  >
-                    <a
-                      href="https://franciscanlobo.github.io/project-4/"
-                      class="overlay-link"
-                      target="_blank"
-                    >
-                      Activity 7
-                    </a>
-                  </div>
-                </div>
-                <p class="p-3 text-white mb-0">
-                  A Harry Potter themed web application that fetches and
-                  displays character data using a public API.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="Contacts-section mt-3" id="Contacts">
-      <div class="container">
-        <h2 class="text-center mb-4">Let's Get Connected</h2>
-        <div class="row justify-content-center g-4">
-          <div class="col-12 col-md-6 col-lg-6 text-center">
-            <div
-              class="contact-card p-5 rounded-4 bg-dark text-white shadow-sm h-100"
-            >
-              <div class="d-flex justify-content-center fs-2 mb-3">
-                <i class="bi bi-envelope-fill"></i>
-              </div>
-              <h5 class="fw-bold mb-3">
-                Feel free to reach out to me through email.
-              </h5>
-              <p class="text-white mb-2">
-                <u>canlobofrancis@gmail.com</u>
-              </p>
-              <p class="text-white fw-bold mb-0">Batangas, Philippines</p>
-            </div>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-6 text-center">
-            <div
-              class="contact-card p-5 rounded-4 bg-dark text-white shadow-sm h-100"
-            >
-              <div class="d-flex justify-content-center fs-2 mb-3">
-                <i class="bi bi-globe"></i>
-              </div>
-              <h5 class="fw-bold mb-3">
-                You can also find me and my work on the web.
-              </h5>
-              <p class="text-white mb-2">
-                <a href="https://github.com/franciscanlobo"
-                  >github.com/franciscanlobo</a
-                >
-              </p>
-              <p class="text-white mb-0">
                 <a
-                  href="https://www.linkedin.com/in/francis-gabrielle-canlobo-940596385/"
-                  >linkedin.com/in/canlobofrancis</a
+                  class="card-link"
+                  href="https://franciscanlobo.github.io/project-1/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-              </p>
-            </div>
+                  View live project
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 2 -->
+            <article class="project-card">
+              <a
+                class="project-image"
+                href="https://franciscanlobo.github.io/project-2/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Kyoto travel website"
+              >
+                <img
+                  src="assets/images/act-5.webp"
+                  alt="Kyoto Tower in Japan"
+                />
+
+                <span class="image-link" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="project-card-body">
+                <p class="project-kicker">03 / WEB DEVELOPMENT</p>
+
+                <h3>Kyoto Travel Guide</h3>
+
+                <p>
+                  A travel-themed website highlighting Kyoto's attractions,
+                  culture, and destinations.
+                </p>
+
+                <a
+                  class="card-link"
+                  href="https://franciscanlobo.github.io/project-2/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View live project
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 3 -->
+            <article class="project-card">
+              <a
+                class="project-image"
+                href="https://franciscanlobo.github.io/project-3/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Studio Ghibli showcase project"
+              >
+                <img
+                  src="assets/images/act-6.webp"
+                  alt="Totoro character illustration"
+                />
+
+                <span class="image-link" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="project-card-body">
+                <p class="project-kicker">04 / WEB DEVELOPMENT</p>
+
+                <h3>Studio Ghibli Showcase</h3>
+
+                <p>
+                  A themed website exploring the worlds and characters of Studio
+                  Ghibli films.
+                </p>
+
+                <a
+                  class="card-link"
+                  href="https://franciscanlobo.github.io/project-3/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View live project
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 4 -->
+            <article class="project-card">
+              <a
+                class="project-image"
+                href="https://franciscanlobo.github.io/project-4/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Harry Potter API project"
+              >
+                <img
+                  src="assets/images/act-7.webp"
+                  alt="The Sorting Hat from the Harry Potter series"
+                />
+
+                <span class="image-link" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="project-card-body">
+                <p class="project-kicker">05 / API INTEGRATION</p>
+
+                <h3>Harry Potter API Explorer</h3>
+
+                <p>
+                  A themed web application that retrieves and displays character
+                  information using a public API.
+                </p>
+
+                <a
+                  class="card-link"
+                  href="https://franciscanlobo.github.io/project-4/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View live project
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section section-block" id="contact">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow">04 / CONTACT</p>
+
+            <h2>
+              Have an opportunity<br />
+              or an idea? <span>Let's talk.</span>
+            </h2>
+
+            <p class="contact-copy">
+              I'm open to connecting, learning, and exploring opportunities
+              where I can contribute and grow.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:canlobofrancis@gmail.com">
+              <span>Email</span>
+
+              <strong>canlobofrancis@gmail.com</strong>
+
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+
+            <a
+              href="https://github.com/franciscanlobo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>GitHub</span>
+
+              <strong>github.com/franciscanlobo</strong>
+
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/francis-gabrielle-canlobo-940596385/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>LinkedIn</span>
+
+              <strong>Francis Gabrielle Canlobo</strong>
+
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand-mark" href="#home"> FGC<span>.</span> </a>
+
+        <span>Made with curiosity by Kiko Canlobo</span>
+
+        <span>© <span id="year">2026</span></span>
       </div>
-    </section>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    <footer class="text-center py-4 mt-5 small">
-      © 2025 Francis Gabrielle Canlobo. All rights reserved.
     </footer>
+
+    <!-- BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
