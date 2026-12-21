@@ -1070,26 +1070,24 @@ button:focus-visible {
   letter-spacing: 0.15em;
 }
 
-/* Individual poster-inspired palettes */
-
-.film-sunset {
-  color: #f4dfc2;
-  background: linear-gradient(180deg, #53636b, #a67e67 55%, #252b30);
+.film-art {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #1a1a1a;
 }
 
-.film-standby {
-  color: #f5e9c9;
-  background: linear-gradient(150deg, #9ab4bf, #526d75 50%, #182a35);
+.film-art img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-.film-angry {
-  color: #f6e9bd;
-  background: linear-gradient(180deg, #e3c23f, #d77d24 48%, #29221e);
-}
-
-.film-whisper {
-  color: #f4edce;
-  background: linear-gradient(160deg, #77a7bf, #557e91 50%, #263d50);
+.film-card:hover .film-art img {
+  transform: scale(1.04);
 }
 
 .film-caption {
